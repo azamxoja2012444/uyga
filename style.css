@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.box{
+    background-color: red;
+    width: 558px;
+    height: 452px;
+
+}
+.parent{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+    gap: 190px;
+}
+.as{
+display: flex; 
+justify-content: center;
+align-items: center; 
+gap: 124px;
+margin-top: 30px;
+}
+.qw{
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+}
+.ad{
+ color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 450px;
+font-size: 64px;
+font-weight: 700;
+
+}
